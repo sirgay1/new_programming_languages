@@ -14,9 +14,9 @@
 
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
-| 1 | [Параллельное умножение матриц](1_threads/task_1_kotlin/README.md) | Kotlin | `1_task_1_kotlin` |
-| 2 | [Параллельная игра «Жизнь»](1_threads/task_2_rust/README.md) | Rust | `1_task_2_rust` |
-| 3 | [Одновременные переводы между счетами](1_threads/task_3_ada/README.md) | Ada | `1_task_3_ada` |
+| 1 | [Параллельное сведение звуковых дорожек](1_threads/task_1_kotlin/README.md) | Kotlin | `1_task_1_kotlin` |
+| 2 | [Параллельный поиск зон затопления](1_threads/task_2_rust/README.md) | Rust | `1_task_2_rust` |
+| 3 | [Управление очередью в камеру термообработки](1_threads/task_3_ada/README.md) | Ada | `1_task_3_ada` |
 | 4 | [Параллельный поиск числа с наибольшим количеством делителей](1_threads/task_4_d/README.md) | D | `1_task_4_d` |
 
 ## Тема 2. Алгоритмические задачи
@@ -26,9 +26,9 @@
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
 | 1 | [Оптимальный порядок умножения цепочки матриц](2_algorithms/task_1_haskell/README.md) (рекурсия) | Haskell | `2_task_1_haskell` |
-| 2 | [Восстановление двоичного дерева по двум обходам](2_algorithms/task_2_scheme/README.md) (рекурсия) | Scheme | `2_task_2_scheme` |
+| 2 | [Рекурсивный поиск выражения со значением 24](2_algorithms/task_2_scheme/README.md) (рекурсия) | Scheme | `2_task_2_scheme` |
 | 3 | [Расчёт сроков работ с зависимостями](2_algorithms/task_3_scala/README.md) | Scala | `2_task_3_scala` |
-| 4 | [Объединение пересекающихся интервалов](2_algorithms/task_4_ocaml/README.md) | OCaml | `2_task_4_ocaml` |
+| 4 | [Минимальное покрытие отрезка интервалами](2_algorithms/task_4_ocaml/README.md) | OCaml | `2_task_4_ocaml` |
 
 ## Тема 3. Ввод/вывод в консоль и файл
 
@@ -37,9 +37,9 @@
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
 | 1 | [Построчное сравнение текстовых файлов](3_io/task_1_perl/README.md) | Perl | `3_task_1_perl` |
-| 2 | [Постраничный просмотр текстового файла](3_io/task_2_lua/README.md) | Lua | `3_task_2_lua` |
+| 2 | [Подготовка адресных этикеток по шаблону](3_io/task_2_lua/README.md) | Lua | `3_task_2_lua` |
 | 3 | [Замена последовательности байтов в файле](3_io/task_3_nim/README.md) | Nim | `3_task_3_nim` |
-| 4 | [Сверка двух инвентаризационных ведомостей](3_io/task_4_ruby/README.md) | Ruby | `3_task_4_ruby` |
+| 4 | [Сборка текста по монтажному листу](3_io/task_4_ruby/README.md) | Ruby | `3_task_4_ruby` |
 
 ## Тема 4. Клиент-серверное взаимодействие
 
@@ -47,10 +47,10 @@
 
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
-| 1 | [Бронирование мест по TCP](4_client_server/task_1_erlang/README.md) | Erlang | `4_task_1_erlang` |
-| 2 | [Удалённый расчёт статистики выборки](4_client_server/task_2_julia/README.md) | Julia | `4_task_2_julia` |
+| 1 | [TCP-сервис обмена книгами](4_client_server/task_1_erlang/README.md) | Erlang | `4_task_1_erlang` |
+| 2 | [TCP-сервис поиска рейса с одной пересадкой](4_client_server/task_2_julia/README.md) | Julia | `4_task_2_julia` |
 | 3 | [Передача файла по TCP с проверкой контрольной суммы](4_client_server/task_3_groovy/README.md) | Groovy | `4_task_3_groovy` |
-| 4 | [Измерение времени ответа UDP-сервера](4_client_server/task_4_elixir/README.md) | Elixir | `4_task_4_elixir` |
+| 4 | [Сбор результатов эстафеты по UDP](4_client_server/task_4_elixir/README.md) | Elixir | `4_task_4_elixir` |
 
 ## Тема 5. Конвертация данных из одного формата в другой
 
@@ -58,7 +58,7 @@
 
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
-| 1 | [Преобразование TSV в таблицу Markdown](5_convert/task_1_fsharp/README.md) | F# | `5_task_1_fsharp` |
+| 1 | [Преобразование расписания в iCalendar](5_convert/task_1_fsharp/README.md) | F# | `5_task_1_fsharp` |
 | 2 | [Преобразование файла INI в EDN](5_convert/task_2_clojure/README.md) | Clojure | `5_task_2_clojure` |
 | 3 | [Преобразование чёрно-белого изображения PBM в PGM](5_convert/task_3_zig/README.md) | Zig | `5_task_3_zig` |
-| 4 | [Преобразование субтитров SRT в WebVTT](5_convert/task_4_swift/README.md) | Swift | `5_task_4_swift` |
+| 4 | [Преобразование модели OBJ в ASCII STL](5_convert/task_4_swift/README.md) | Swift | `5_task_4_swift` |
