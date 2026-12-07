@@ -15,7 +15,7 @@
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
 | 1 | [Параллельное сведение звуковых дорожек](1_threads/task_1_kotlin/README.md) | Kotlin | `1_task_1_kotlin` |
-| 2 | [Параллельный поиск зон затопления](1_threads/task_2_rust/README.md) | Rust | `1_task_2_rust` |
+| 2 | [Параллельный расчёт видимости на карте высот](1_threads/task_2_rust/README.md) | Rust | `1_task_2_rust` |
 | 3 | [Управление очередью в камеру термообработки](1_threads/task_3_ada/README.md) | Ada | `1_task_3_ada` |
 | 4 | [Параллельный поиск числа с наибольшим количеством делителей](1_threads/task_4_d/README.md) | D | `1_task_4_d` |
 
@@ -58,7 +58,7 @@
 
 | № | Задача | Язык | Ветка для реализации |
 |---|--------|------|-------|
-| 1 | [Преобразование расписания в iCalendar](5_convert/task_1_fsharp/README.md) | F# | `5_task_1_fsharp` |
+| 1 | [Преобразование графа из DOT в GML](5_convert/task_1_fsharp/README.md) | F# | `5_task_1_fsharp` |
 | 2 | [Преобразование файла INI в EDN](5_convert/task_2_clojure/README.md) | Clojure | `5_task_2_clojure` |
 | 3 | [Преобразование чёрно-белого изображения PBM в PGM](5_convert/task_3_zig/README.md) | Zig | `5_task_3_zig` |
 | 4 | [Преобразование модели OBJ в ASCII STL](5_convert/task_4_swift/README.md) | Swift | `5_task_4_swift` |
