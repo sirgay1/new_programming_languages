@@ -20,3 +20,5 @@
 ## Пример
 
 Первый клиент отправляет `OFFER u1 dune solaris` и получает `OPEN 1`. Второй отправляет `OFFER u2 solaris dune` и получает `MATCH 2 1`. Теперь запрос первого клиента `STATUS 1` возвращает `MATCH 1 2`.
+
+Ссылка на видео - https://disk.yandex.ru/i/wGf1dpnD6Rkk6Q
