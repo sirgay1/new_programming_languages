@@ -36,3 +36,5 @@ P2
 255 0 255
 0 255 0
 ```
+
+Ссылка на видео - https://disk.yandex.ru/i/DXaOOgjJouOWNw
