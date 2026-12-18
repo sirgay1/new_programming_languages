@@ -41,3 +41,5 @@ graph [
   edge [ source 1 target 2 weight 1 ]
 ]
 ```
+
+Ссылка на видео - https://disk.yandex.ru/i/_LhYucqyPMAKCA
