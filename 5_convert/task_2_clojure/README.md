@@ -29,3 +29,5 @@ port=8080
 ```text
 {"server" {"host" "localhost", "port" "8080"}}
 ```
+
+Ссылка на видео - https://disk.yandex.ru/i/-o4fOi-5OR-naA
