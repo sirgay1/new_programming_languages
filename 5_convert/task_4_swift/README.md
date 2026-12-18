@@ -37,3 +37,5 @@ f 1 2 3 4
     endloop
   endfacet
 ```
+
+Ссылка на видео - https://disk.yandex.ru/i/-UElcNtsmlru_g
